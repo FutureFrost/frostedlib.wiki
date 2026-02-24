@@ -18,7 +18,7 @@ FrostedLib offers simple, reliable methods for managing player positions and han
 ## Table of Contents
 
 - [Installation](https://github.com/FutureFrost/frostedlib/wiki/Installation)
-- Action Types
+- Entity Action Types
 - Condition Types
 - Commands
 - Troubleshooting
