@@ -3,7 +3,7 @@
 
 ## What entity condition types does FrostedLib add?
 
-- Has Position
+- [Has Position](https://github.com/FutureFrost/frostedlib/wiki/Has-Position-Condition)
 
 #
 
