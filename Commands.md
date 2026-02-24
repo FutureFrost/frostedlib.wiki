@@ -4,12 +4,29 @@ The mod gives you access to several commands that make testing easier while deve
 
 ## What commands does the mod add?
 
-- `/frostedlib clear`
-- `/frostedlib copy`
-- `/frostedlib list`
-- `/frostedlib remove`
-- `/frostedlib return`
-- `/frostedlib save`
+- `/frostedlib clear [Target]`
+
+  - Removes all saved positions from a target.
+
+- `/frostedlib copy [Target(s)] [Source ID] [Target ID] Overwrite`
+
+  - Copies the position data from one ID to another. If "overwrite" is placed at the end, it will replace the data saved in the target ID.
+
+- `/frostedlib list [Target]`
+
+  - Lists all saved positions and their data from a target.
+
+- `/frostedlib remove [Target(s)] [Position ID]`
+
+  - Removes a specified ID from specified target(s).
+
+- `/frostedlib return [Target(s)] [Position ID]`
+
+  - Returns target(s) to a saved position. Teleports them to their spawn point if the ID is not found.
+
+- `/frostedlib save [Target(s)] [Position ID]`
+
+  - Saves a specified ID to target(s).
 
 #
 
