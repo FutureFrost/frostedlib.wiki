@@ -7,4 +7,4 @@
 
 #
 
-[**← Back to Home Page**](https://github.com/FutureFrost/frostedlib/wiki)
+[**← Back to Home**](https://github.com/FutureFrost/frostedlib/wiki)
