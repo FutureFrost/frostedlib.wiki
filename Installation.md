@@ -7,4 +7,4 @@ You can install the mod just like any other. Simply download the file from the M
 Everyone who intends to use an origin that relies on at least one of the methods from this mod will need to have it installed. Notably, the mod is required on both the client and server sides. I would recommend that if you have the mod on the server, ensure all players also have it installed to be safe.
 #
 
-[**← Back to Home Page**](https://github.com/FutureFrost/frostedlib/wiki)
+[**← Back to Home**](https://github.com/FutureFrost/frostedlib/wiki)
