@@ -26,4 +26,4 @@ Entity action types can be triggered through [action-related](https://origins.re
 
 #
 
-[**← Back to Home Page**](https://github.com/FutureFrost/frostedlib/wiki)
+[**← Back to Home**](https://github.com/FutureFrost/frostedlib/wiki)
