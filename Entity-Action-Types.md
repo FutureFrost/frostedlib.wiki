@@ -9,7 +9,7 @@ Entity action types can be triggered through [action-related](https://origins.re
 ## What entity action types does FrostedLib add?
 
 ### Position Management
-- Copy Position
+- [Copy Position](https://github.com/FutureFrost/frostedlib/wiki/Copy-Position-Action)
 - Remove Position
 - Return Position
 - Save Position
