@@ -13,7 +13,7 @@ FrostedLib offers simple, reliable methods for managing player positions and han
 - This wiki ****will**** provide information about the methods included, their variables, and potential use cases.
 - This wiki ****will**** provide information about the commands that are added for testing purposes and how to use them.
 - This wiki ****will**** provide information on the various errors that may occur and what they mean.
-- This wiki ****will not**** teach you how to make Origins data packs from scratch. Make sure that you have studied the [official Origins wiki](https://origins.readthedocs.io/en/latest/).
+- This wiki ****will not**** teach you how to make Origins data packs from scratch. Make sure that you have studied the official [Origins wiki](https://origins.readthedocs.io/en/latest/).
 
 ## Table of Contents
 
