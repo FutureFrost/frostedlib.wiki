@@ -36,4 +36,4 @@ Some errors are inevitable; others are a little more significant. Below is a mor
 
 #
 
-[← Back to Home](https://github.com/FutureFrost/frostedlib/wiki)
+[**← Back to Home**](https://github.com/FutureFrost/frostedlib/wiki)
