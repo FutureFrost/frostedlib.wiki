@@ -1,3 +1,5 @@
+[**← Back to home page.**](https://github.com/FutureFrost/frostedlib/wiki)
+
 ## How do I install the mod?
 
 You can install the mod just like any other. Simply download the file from the Modrinth (WIP) or CurseForge (WIP) page and drop it into your mods folder. Keep in mind that you will obviously need the required mod loader to be installed as well.
