@@ -33,3 +33,7 @@ Some errors are inevitable; others are a little more significant. Below is a mor
 
   - Meaning: The actual teleportation operation failed.
   - Triggered when: After finding a valid position, the game fails to move the entity to that location. This could be due to server-side issues or entity-specific restrictions.
+
+#
+
+[← Back to Home](https://github.com/FutureFrost/frostedlib/wiki)
