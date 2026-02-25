@@ -18,7 +18,7 @@ Entity action types can be triggered through [action-related](https://origins.re
 - [Biome Teleport](https://github.com/FutureFrost/frostedlib/wiki/Biome-Teleport-Action)
 - [Fixed Teleport](https://github.com/FutureFrost/frostedlib/wiki/Fixed-Teleport-Action)
 - [Relative Teleport](https://github.com/FutureFrost/frostedlib/wiki/Relative-Teleport-Action)
-- Structure Teleport
+- [Structure Teleport](https://github.com/FutureFrost/frostedlib/wiki/Structure-Teleport-Action)
 
 ### Other
 - [Action at Position](https://github.com/FutureFrost/frostedlib/wiki/Action-at-Position-Action)
