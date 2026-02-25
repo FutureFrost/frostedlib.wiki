@@ -11,7 +11,7 @@ Entity action types can be triggered through [action-related](https://origins.re
 ### Position Management
 - [Copy Position](https://github.com/FutureFrost/frostedlib/wiki/Copy-Position-Action)
 - [Remove Position](https://github.com/FutureFrost/frostedlib/wiki/Remove-Position-Action)
-- Return Position
+- [Return Position](https://github.com/FutureFrost/frostedlib/wiki/Return-Position-Action)
 - Save Position
 
 ### Teleportation
