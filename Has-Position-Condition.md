@@ -4,7 +4,7 @@
 
 Type ID: `frostedlib:has_position`
 
-## What does the condition do?
+## What does this condition do?
 
 This condition checks if the entity has a position saved to a specified ID. If they do, it passes as true. Additionally, the developer can specify whether they want the condition to check if the dimension is valid, meaning it checks if the saved position is in the same dimension, or a specific dimension if specified.
 
