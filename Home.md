@@ -26,4 +26,5 @@ The example `position_id` values shown throughout this wiki, such as `home`, are
 - [Condition Types](https://github.com/FutureFrost/frostedlib/wiki/Entity-Condition-Types)
 - [Commands](https://github.com/FutureFrost/frostedlib/wiki/Commands)
 - Target Height Strategies
+- Platform Shapes
 - [Troubleshooting](https://github.com/FutureFrost/frostedlib/wiki/Troubleshooting)
