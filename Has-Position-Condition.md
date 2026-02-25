@@ -20,7 +20,7 @@ This condition checks if the entity has a position saved to a specified ID. If t
 
 Checks if the entity has a position with the ID `nether_position`.
 
-```
+```json
 "condition": {
         "type": "frostedlib:has_position",
         "position_id": "nether_position"
@@ -31,7 +31,7 @@ Checks if the entity has a position with the ID `nether_position`.
 
 Teleports the entity to their `nether_position` if they are in the nether.
 
-```
+```json
 {
     "condition": {
         "type": "frostedlib:has_position",
