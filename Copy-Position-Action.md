@@ -8,7 +8,7 @@ Type ID: `frostedlib:copy_pos`
 
 Copies a saved position's data to another within an entity's stored position data. This action allows you to duplicate existing position entries, making them accessible under a different identifier. 
 
-## What variables does the action type have?
+## What variables does this action type have?
 
 |Field|Type|Default|Description|
 |-----|----|-------|-----------|
