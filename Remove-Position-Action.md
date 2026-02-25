@@ -8,7 +8,7 @@ Type ID: `frostedlib:remove_pos`
 
 Removes a saved position from an entity's stored position data. This action allows you to delete previously saved positions, which, for instance, ensures an entity cannot reuse a position after teleporting to it.
 
-## What variables does the action type have?
+## What variables does this action type have?
 
 |Field|Type|Default|Description|
 |-----|----|-------|-----------|
