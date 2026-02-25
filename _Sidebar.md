@@ -1,7 +1,5 @@
 ## [Home](https://github.com/FutureFrost/frostedlib/wiki)
 
-***
-
 ## General
 
 [Installation](https://github.com/FutureFrost/frostedlib/wiki/Installation)
@@ -13,8 +11,6 @@
 [Platform Shapes](https://github.com/FutureFrost/frostedlib/wiki/Platform-Shapes)
 
 [Troubleshooting](https://github.com/FutureFrost/frostedlib/wiki/Troubleshooting)
-
-***
 
 ## **Entity Action Types**
 
@@ -43,8 +39,6 @@
 [Action at Position](https://github.com/FutureFrost/frostedlib/wiki/Action-at-Position-Action)
 
 [Fake Respawn](https://github.com/FutureFrost/frostedlib/wiki/Fake-Respawn-Action)
-
-***
 
 ## **Entity Condition Types**
 
