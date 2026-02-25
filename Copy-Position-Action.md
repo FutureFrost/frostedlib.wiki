@@ -21,7 +21,7 @@ Copies a saved position's data to another within an entity's stored position dat
 
 Copies the position data from `home` to `home_backup`,
 
-```
+```json
 "entity_action": {
     "type": "frostedlib:copy_pos",
     "source_id": "home",
@@ -33,7 +33,7 @@ Copies the position data from `home` to `home_backup`,
 
 Stores a history of positions from the past 3 seconds.
 
-```
+```json
 {
     "type": "origins:action_over_time",
     "interval": 20,
