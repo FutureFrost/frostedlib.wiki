@@ -8,7 +8,7 @@ Type ID: `frostedlib:return_pos`
 
 Teleports an entity to a previously saved position identified by a specific ID. If the position doesn't exist, it executes a failsafe that can be customized.
 
-## What variables does the action type have?
+## What variables does this action type have?
 
 |Field|Type|Default|Description|
 |-----|----|-------|-----------|
