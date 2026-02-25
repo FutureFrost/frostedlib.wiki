@@ -19,7 +19,7 @@ Removes a saved position from an entity's stored position data. This action allo
 
 Removes the saved position with ID `home`.
 
-```
+```json
 "entity_action": {
     "type": "frostedlib:remove_pos",
     "position_id": "home"
@@ -30,7 +30,7 @@ Removes the saved position with ID `home`.
 
 If the entity has the saved position `tp_back`, they will be teleported to it, and then the position will be deleted so they cannot teleport to it again without somehow setting a new `tp_back` position.
 
-```
+```json
 {
     "condition": {
         "type": "frostedlib:has_position",
