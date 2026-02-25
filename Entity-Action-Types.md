@@ -22,7 +22,7 @@ Entity action types can be triggered through [action-related](https://origins.re
 
 ### Other
 - [Action at Position](https://github.com/FutureFrost/frostedlib/wiki/Action-at-Position-Action)
-- Fake Respawn
+- [Fake Respawn](https://github.com/FutureFrost/frostedlib/wiki/Fake-Respawn-Action)
 
 #
 
