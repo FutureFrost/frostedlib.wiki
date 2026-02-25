@@ -19,7 +19,7 @@ Saves the current position data of an entity under a specified ID for later refe
 
 Saves the entity's current position under the identifier `home`.
 
-```
+```json
 "entity_action": {
     "type": "frostedlib:save_pos",
     "position_id": "home"
@@ -30,7 +30,7 @@ Saves the entity's current position under the identifier `home`.
 
 Saves the entity's position under `recall` and then teleports them back to it after ten seconds.
 
-```
+```json
 {
     "type": "origins:active_self",
     "entity_action": {
