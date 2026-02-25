@@ -1,6 +1,6 @@
 ## How do I install the mod?
 
-You can install the mod just like any other. Simply download the file from the Modrinth (WIP) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/frostedlib/files/all?page=1&pageSize=20&showAlphaFiles=hide) page and drop it into your mods folder. Keep in mind that you will obviously need the required mod loader to be installed as well.
+You can install the mod just like any other. Simply download the file from the [Modrinth](https://modrinth.com/mod/frostedlib) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/frostedlib/files/all?page=1&pageSize=20&showAlphaFiles=hide) page and drop it into your mods folder. Keep in mind that you will obviously need the required mod loader to be installed as well.
 
 ## Who all needs to install the mod?
 
