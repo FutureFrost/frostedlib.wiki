@@ -31,7 +31,7 @@ It should also be used with caution from the perspective of the performance impa
 
 Creates an explosion at the position saved to the ID `explode`.
 
-```
+```json
 "entity_action": {
     "type": "frostedlib:action_at_pos",
     "action": {
@@ -47,7 +47,7 @@ Creates an explosion at the position saved to the ID `explode`.
 
 Creates particles at the saved position `particles` when in the same dimension as the saved position.
 
-```
+```json
 {
     "condition": {
         "type": "frostedlib:has_position",
