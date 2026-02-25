@@ -4,7 +4,7 @@
 
 Type ID: `frostedlib:remove_pos`
 
-## What does the action type do? 
+## What does this action type do? 
 
 Removes a saved position from an entity's stored position data. This action allows you to delete previously saved positions, which, for instance, ensures an entity cannot reuse a position after teleporting to it.
 
