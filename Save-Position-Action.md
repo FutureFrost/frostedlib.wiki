@@ -8,7 +8,7 @@ Type ID: `frostedlib:save_pos`
 
 Saves the current position data of an entity under a specified ID for later reference.
 
-## What variables does the action type have?
+## What variables does this action type have?
 
 |Field|Type|Default|Description|
 |-----|----|-------|-----------|
