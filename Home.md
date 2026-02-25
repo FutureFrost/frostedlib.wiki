@@ -15,6 +15,10 @@ FrostedLib offers simple, reliable methods for managing player positions and han
 - This wiki ****will**** provide information on the various errors that may occur and what they mean.
 - This wiki ****will not**** teach you how to make Origins data packs from scratch. Make sure that you have studied the official [Origins wiki](https://origins.readthedocs.io/en/latest/).
 
+## An important note regarding position IDs!
+
+The example `position_id` values shown throughout this wiki, such as `home`, are simplified for demonstration only. In practice, you should avoid generic identifiers as the mod stores all position data in a shared space. In other words, origins do not have isolated storage. To avoid conflicts between origins, it is best to implement distinct values similar to `ff_tiltkin_pos` instead.
+
 ## Table of Contents
 
 - [Installation](https://github.com/FutureFrost/frostedlib/wiki/Installation)
