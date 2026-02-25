@@ -59,7 +59,6 @@ Teleports the entity directly to a Nether fortress, making sure that they are ac
         "target_dimension": "minecraft:the_nether",
         "search_radius": 64,
         "max_search_attempts": 256,
-        "target_height": "unexposed",
         "random_offset": 16
     },
     "cooldown": 20,
