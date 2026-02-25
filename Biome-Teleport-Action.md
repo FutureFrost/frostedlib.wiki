@@ -18,7 +18,7 @@ This action teleports the entity to a specified biome within the target dimensio
 |`scale_factor`|[Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)|`1.0`|Scales the starting search position based on current coordinates. Useful for cross-dimensional travel.|
 |`search_radius`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)|`32`|Radius (in blocks) to search for a safe landing spot.|
 |`max_search_attempts`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)|`50`|The maximum number of attempts to find a safe position.|
-|`target_height`|[String](https://origins.readthedocs.io/en/latest/types/data_types/string/)|`exposed`|The height-finding strategy used. ADD LINK HERE|
+|`target_height`|[String](https://origins.readthedocs.io/en/latest/types/data_types/string/)|`exposed`|The [height-finding strategy](https://github.com/FutureFrost/frostedlib/wiki/Target-Height-Strategies) used.|
 |`target_y`|[Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)|_Optional_|Used if `target_height` is set to `fixed`. If not specified, uses the current entity y-level instead.|
 |`strict_height`|[Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/)|`false`|If `true`, the action fails when exact height requirements aren't met.|
 |`liquids_safe`|[Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/)|`false`|If `true`, only liquids set by `liquid_condition` are considered safe. If `false`, only liquids set by `liquid_condition` are considered unsafe.|
