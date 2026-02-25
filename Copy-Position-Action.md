@@ -4,7 +4,7 @@
 
 Type ID: `frostedlib:copy_pos`
 
-## What does the action type do?
+## What does this action type do?
 
 Copies a saved position's data to another within an entity's stored position data. This action allows you to duplicate existing position entries, making them accessible under a different identifier. 
 
