@@ -1,4 +1,4 @@
-# Action At Pos
+# Action At Position
 
 [Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
 
