@@ -25,7 +25,7 @@ This action teleports the entity to a specified biome within the target dimensio
 |`liquid_condition`|[Fluid Condition Type](https://origins.readthedocs.io/en/latest/types/fluid_condition_types/)|_Optional_|The specific liquids that are considered safe or unsafe. Defaults to all liquids.|
 |`generate_platform`|[Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/)|`false`|Whether to create a safe position via a platform when one cannot be found (when over liquids or in a void).|
 |`platform_block`|[Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)|`minecraft:obsidian`|The block to use for platform generation|
-|`platform_shape`|[String](https://origins.readthedocs.io/en/latest/types/data_types/string/)|`square`|The [shape](https://github.com/FutureFrost/frostedlib/wiki/Platform-Shapes) of platform.|
+|`platform_shape`|[String](https://origins.readthedocs.io/en/latest/types/data_types/string/)|`square`|The [shape](https://github.com/FutureFrost/frostedlib/wiki/Platform-Shapes) of the platform.|
 |`platform_size`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)|`2`|The radius of the platform in blocks.|
 |`random_offset`|[Float](https://origins.readthedocs.io/en/latest/types/data_types/float/)|`0.0`|The maximum random horizontal offset to apply to the destination.|
 |`show_message`|[Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/)|`false`|If `true`, sends feedback messages to the player or logs information about the operation.|
