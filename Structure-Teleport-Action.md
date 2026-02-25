@@ -25,6 +25,7 @@ This action teleports the entity to a specified structure within the target dime
 |`liquids_safe`|[Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/)|`false`|If `true`, only liquids set by `liquid_condition` are considered safe. If `false`, only liquids set by `liquid_condition` are considered unsafe.|
 |`liquid_condition`|[Fluid Condition Type](https://origins.readthedocs.io/en/latest/types/fluid_condition_types/)|_Optional_|The specific liquids that are considered safe or unsafe. Defaults to all liquids.|
 |`generate_platform`|[Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/)|`false`|Whether to create a safe position via a platform when one cannot be found (when over liquids or in a void).|
+|`force_platform`|[Boolean](https://origins.readthedocs.io/en/latest/types/data_types/boolean/)|`false`|If `true`, it will force a platform to be spawned even when not needed. Requires `generate_platform` to be set to `true`.|
 |`platform_block`|[Identifier](https://origins.readthedocs.io/en/latest/types/data_types/identifier/)|`minecraft:obsidian`|The block to use for platform generation.|
 |`platform_shape`|[String](https://origins.readthedocs.io/en/latest/types/data_types/string/)|`square`|The [shape](https://github.com/FutureFrost/frostedlib/wiki/Platform-Shapes) of the platform.|
 |`platform_size`|[Integer](https://origins.readthedocs.io/en/latest/types/data_types/integer/)|`2`|The radius of the platform in blocks.|
