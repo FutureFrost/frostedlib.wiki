@@ -4,7 +4,7 @@
 
 Type ID: `frostedlib:return_pos`
 
-## What does the action type do?
+## What does this action type do?
 
 Teleports an entity to a previously saved position identified by a specific ID. If the position doesn't exist, it executes a failsafe that can be customized.
 
