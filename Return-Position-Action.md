@@ -20,7 +20,7 @@ Teleports an entity to a previously saved position identified by a specific ID. 
 
 Returns the player to their saved `home` position.
 
-```
+```json
 "entity_action": {
     "type": "frostedlib:return_pos",
     "position_id": "home"
@@ -31,7 +31,7 @@ Returns the player to their saved `home` position.
 
 Teleports the entity back to their `return_pylon` position. If the `return_pylon` is not set, the entity will be notified that their return pylon has not been placed.
 
-```
+```json
 {
     "type": "origins:active_self",
     "entity_action": {
