@@ -43,3 +43,5 @@
 ## **Entity Condition Types**
 
 [Has Position](https://github.com/FutureFrost/frostedlib/wiki/Has-Position-Condition)
+
+[Total XP](https://github.com/FutureFrost/frostedlib/wiki/Total-XP-Condition)
