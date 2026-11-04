@@ -40,6 +40,10 @@
 
 [Fake Respawn](https://github.com/FutureFrost/frostedlib/wiki/Fake-Respawn-Action)
 
+## **Bi-entity Action Types**
+
+[Provoke Entity](https://github.com/FutureFrost/frostedlib/wiki/Provoke-Entity-Action)
+
 ## **Entity Condition Types**
 
 [Has Position](https://github.com/FutureFrost/frostedlib/wiki/Has-Position-Condition)
