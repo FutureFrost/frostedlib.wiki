@@ -23,6 +23,7 @@ The example `position_id` values shown throughout this wiki, such as `home`, are
 
 - [Installation](https://github.com/FutureFrost/frostedlib/wiki/Installation)
 - [Entity Action Types](https://github.com/FutureFrost/frostedlib/wiki/Entity-Action-Types)
+- [Bi-entity Action Types](https://github.com/FutureFrost/frostedlib/wiki/Bi%E2%80%90entity-Action-Types)
 - [Condition Types](https://github.com/FutureFrost/frostedlib/wiki/Entity-Condition-Types)
 - [Commands](https://github.com/FutureFrost/frostedlib/wiki/Commands)
 - [Target Height Strategies](https://github.com/FutureFrost/frostedlib/wiki/Target-Height-Strategies)
