@@ -8,7 +8,7 @@ Bi-entity action types can be triggered through power or action types that provi
 
 ## What bi-entity action types does FrostedLib add?
 
-- [Provoke Entity](link)
+- [Provoke Entity](https://github.com/FutureFrost/frostedlib/wiki/Provoke-Entity-Action)
 
 #
 
